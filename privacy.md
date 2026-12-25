@@ -1,6 +1,6 @@
 # BusNav privacy policy
 
-Last updated December 22, 2026.
+Last updated December 25, 2026.
 
 ## In short
 
@@ -16,7 +16,7 @@ BusNav uses your location on the phone to show the bus and give directions. On i
 
 ## What leaves your phone
 
-Map pictures come from OpenFreeMap, which sees your network address and the area you view or download. With Apple Maps or Google Maps switched on, Apple or Google sees that too, under its own privacy policy. An address you type is sent, with a place to search near, to Apple on iPhone or to Photon (komoot) on Android. Road data is downloaded from GitHub, which sees your network address. Tips are paid through the App Store or Google Play.
+Map pictures come from OpenFreeMap, which sees your network address and the area you view or download. With Apple Maps or Google Maps switched on, Apple or Google sees that too, under its own privacy policy. An address you type is sent, with a place to search near, to Apple on iPhone or to Photon (komoot) on Android. A pin you drop in Places is sent to the same service to find the address nearest it. Road data is downloaded from GitHub, which sees your network address. Tips are paid through the App Store on iPhone, or on Ko-fi in your browser on Android, each under its own privacy policy. A tip on Ko-fi may show the developer the name and email you give there.
 
 ## Files you share
 
